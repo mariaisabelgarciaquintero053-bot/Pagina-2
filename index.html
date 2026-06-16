@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pepito Perez</title>
+
+    <style>
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+
+        header {
+            background-color: #3b3838;
+            color: white;
+            padding: 15px 20px;
+            overflow: hidden; 
+        }
+        .nombre-logo { float: left; font-weight: bold; }
+        .menu-nav { float: right; }
+        .menu-nav a { color: white; margin-left: 20px; text-decoration: none; }
+
+      
+        .seccion-info {
+            padding: 60px;
+            text-align: justify;
+        }
+        .seccion-info img { width: 200px; text-align: left; margin-right: 20px; float: left; }  
+
+        /* Franja naranja */
+        .franja-naranja {
+            background-color: #e67e22;
+            color: white;
+            padding: 50px;
+            text-align: center;
+        }
+        .foto-perfil {
+            width: 100px;
+            border-radius: 50%; 
+        
+
+       
+        .contenedor-proyectos {
+            padding: 20px;
+            text-align: center;
+            overflow: hidden; 
+        }
+        .tarjeta-proyecto {
+            float: left; 
+            width: 22%; 
+            margin: 1.5%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            box-sizing: border-box; /* Mantiene el tamaño exacto aunque tenga padding */
+        }
+        .tarjeta-proyecto img { width: 100%; }
+
+        /* Pie de página */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #383838;
+        }
+      
+button {
+    background-color: #e67e22; 
+    color: white;            
+    border: none;            
+    padding: 10px 20px;        
+    cursor: pointer;   
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nombre">Pepito Perez </div>
+        <div class="menu-nav">
+            <a href="#">Inicio</a>
+            <a href="#">¿Quién soy?</a>
+            <a href="#">Proyectos</a>
+        </div>
+    </header>
+
+    <section class="seccion-info">
+        <img class="imagen" src="https://thumbs.dreamstime.com/b/hombre-sentado-la-…ador-en-el-trabajo-casa-pasatiempos-210371125.jpg" alt="Ilustración" class= "imagen1">
+        <h1>¿Quién soy?</h1>
+        <p>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque malesuada scelerisque lacinia. Nunc eu turpis consectetur, ultricies lacus non, iaculis nisl. Maecenas blandit semper facilisis. Aliquam quis diam vitae erat maximus semper at ac mauris. Phasellus consectetur, odio id sodales eleifend, nisl tortor convallis est, non scelerisque odio augue non eros. Donec eu eros a est porttitor ultrices. </p>
+        <button>Leer más</button>
+    </section>
+
+    <section class="franja-naranja">
+        <img class="foto-perfil" src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Foto">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perferendis odio amet nulla ad nobis minima doloribus inventore, aspernatur distinctio dicta ipsam fugit suscipit ullam architecto eos molestias placeat rerum facere.</p>
+        <p><strong>- Pepito Perez</strong></p>
+    </section>
+
+    <section class="contenedor-proyectos">
+        <h2>Mis proyectos</h2>
+        
+        <div class="tarjeta-proyecto">
+            <img src="https://i.pinimg.com/736x/58/89/d0/5889d008159e908d8f6b992df37f5b74.jpg" alt="Proyecto">
+            <h3>Proyecto 1</h3>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Cupiditate sit nissi beatae amet blanditiis placeat repellar minima assumenda, animi impedir totam, voluptatum aut nihil alias laboriosam expedita, dolor nam voluptatem.</p>
+            <button>Ver proyecto</button>
+        </div>
+        <div class="tarjeta-proyecto">
+            <img src="https://mir-s3-cdn-cf.behance.net/projects/404/db4af674295287.Y3JvcCwxODQxLDE0NDAsNDEsMA.jpg" alt="Proyecto">
+            <h3>Proyecto 2</h3>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Cupiditate sit nissi beatae amet blanditiis placeat repellar minima assumenda, animi impedir totam, voluptatum aut nihil alias laboriosam expedita, dolor nam voluptatem.</p>
+            <button>Ver proyecto</button>
+        </div>
+        <div class="tarjeta-proyecto">
+            <img src="https://endeavor.prueba.limpioybueno.com/wp-content/uploads/2018/12/books-business-computer.jpg" alt="Proyecto">
+            <h3>Proyecto 3</h3>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Cupiditate sit nissi beatae amet blanditiis placeat repellar minima assumenda, animi impedir totam, voluptatum aut nihil alias laboriosam expedita, dolor nam voluptatem.</p>
+            <button>Ver proyecto</button>
+        </div>
+        <div class="tarjeta-proyecto">
+            <img src="https://executivecon.com/wp-content/uploads/2014/06/picjumbo.com_hnck4005-750x530-jas.jpg" alt="Proyecto">
+            <h3>Proyecto 4</h3>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Cupiditate sit nissi beatae amet blanditiis placeat repellar minima assumenda, animi impedir totam, voluptatum aut nihil alias laboriosam expedita, dolor nam voluptatem.</p>
+            <button>Ver proyecto</button>
+        </div>
+    </section>
+
+    <footer>
+        <p> Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
